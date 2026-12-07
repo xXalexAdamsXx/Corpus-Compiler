@@ -1,0 +1,20 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Generated recordings, annotations, and exports
+[Oo]riginals/
+[Vv]ocals/
+Corpus-????????/
+corpus-session.json
+Corpus.xlsx
+
+# Locally downloaded transcription models
+[Mm]odels/
+*.safetensors
+*.onnx
+*.onnx_data
+model.bin
